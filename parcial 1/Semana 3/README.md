@@ -10,7 +10,7 @@ Este proyecto resuelve el mismo problema con dos enfoques distintos: un **sistem
 ### Estructura
 
 ```
-Semana 3
+Repositorio GitHub
 ├── programacion_tradicional/
 │   └── tradicional.py
 ├── programacion_poo/
