@@ -8,14 +8,19 @@
 # mediante funciones independientes.
 # ==========================================================
 
+# Se usa datetime solo para validar el formato de la fecha
+from datetime import datetime
 
-def solicitar_edad():
-    """Pide la edad por teclado y valida que sea un número entero positivo."""
+
+def solicitar_fecha_nacimiento():
+    """Pide la fecha de nacimiento por teclado y valida el formato dd/mm/aaaa."""
     while True:
-        edad = input("Ingrese la edad de la mascota (en años): ")
-        if edad.isdigit():
-            return int(edad)
-        print("Edad no válida. Ingrese un número entero positivo.")
+        fecha_nacimiento = input("Ingrese la fecha de nacimiento (dd/mm/aaaa): ")
+        try:
+            datetime.strptime(fecha_nacimiento, "%d/%m/%Y")
+            return fecha_nacimiento
+        except ValueError:
+            print("Fecha no válida. Use el formato dd/mm/aaaa, por ejemplo 15/03/2022.")
 
 
 def registrar_mascota():
@@ -23,18 +28,18 @@ def registrar_mascota():
     print("===== REGISTRO DE MASCOTA =====")
     nombre = input("Ingrese el nombre de la mascota: ")
     especie = input("Ingrese la especie de la mascota: ")
-    edad = solicitar_edad()
+    fecha_nacimiento = solicitar_fecha_nacimiento()
 
     # Se retornan los datos como variables separadas
-    return nombre, especie, edad
+    return nombre, especie, fecha_nacimiento
 
 
-def mostrar_mascota(nombre, especie, edad):
+def mostrar_mascota(nombre, especie, fecha_nacimiento):
     """Muestra de forma organizada la información de la mascota."""
     print("\n===== INFORMACIÓN DE LA MASCOTA =====")
-    print(f"Nombre  : {nombre}")
-    print(f"Especie : {especie}")
-    print(f"Edad    : {edad} año(s)")
+    print(f"Nombre              : {nombre}")
+    print(f"Especie             : {especie}")
+    print(f"Fecha de nacimiento : {fecha_nacimiento}")
 
 
 # ==========================================================
@@ -42,7 +47,7 @@ def mostrar_mascota(nombre, especie, edad):
 # ==========================================================
 
 # 1. Registrar la mascota (los datos se guardan en variables)
-nombre, especie, edad = registrar_mascota()
+nombre, especie, fecha_nacimiento = registrar_mascota()
 
 # 2. Mostrar la información registrada
-mostrar_mascota(nombre, especie, edad)
+mostrar_mascota(nombre, especie, fecha_nacimiento)
