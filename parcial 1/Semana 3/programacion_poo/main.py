@@ -1,7 +1,7 @@
 # ==========================================================
 # Programa principal
 # Sistema de gestión de mascotas usando POO
-# Autor: Joel Zavala
+# Autor: Joel Alexander Zavala Pachay
 # ==========================================================
 
 # Se importa la clase Mascota desde el archivo mascota.py

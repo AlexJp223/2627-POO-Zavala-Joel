@@ -1,6 +1,6 @@
 # Tarea Semana 3: Programación Tradicional vs. Programación Orientada a Objetos
 
-**Estudiante:** Joel Zavala
+**Estudiante:** Joel Alexander Zavala Pachay
 **Asignatura:** Programación Orientada a Objetos
 
 ## Descripción

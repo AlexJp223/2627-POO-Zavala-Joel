@@ -1,7 +1,7 @@
 # ==========================================================
 # Programación Tradicional
 # Sistema básico de gestión de mascotas
-# Autor: Joel Zavala
+# Autor: Joel Alexander Zavala Pachay
 # ----------------------------------------------------------
 # En este programa NO se usan clases ni objetos.
 # La información se guarda en variables y se procesa

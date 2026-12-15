@@ -1,6 +1,6 @@
 # ==========================================================
 # Clase Mascota
-# Autor: Joel Zavala
+# Autor: Joel Alexander Zavala Pachay
 # ----------------------------------------------------------
 # Abstracción: la clase representa una mascota tomando solo
 # los datos necesarios para el sistema (nombre, especie, fecha de nacimiento)
