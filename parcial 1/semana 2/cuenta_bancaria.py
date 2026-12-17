@@ -1,6 +1,15 @@
-# Tarea Semana 2 - Programación Orientada a Objetos
-# Estudiante: Joel Zavala
-# Tema: clases y objetos, usando como ejemplo una cuenta bancaria
+"""
+Semana 2 - Programación Orientada a Objetos
+Tema: Clase y objeto
+Estudiante: Joel Zavala
+
+Una clase es una plantilla que define los atributos (datos) y los
+métodos (acciones) de algo del mundo real. Un objeto es una instancia
+de esa clase: un caso concreto con sus propios valores.
+
+En este programa la clase CuentaBancaria representa una cuenta de banco,
+y cuenta1 y cuenta2 son dos objetos creados a partir de ella.
+"""
 
 
 class CuentaBancaria:
